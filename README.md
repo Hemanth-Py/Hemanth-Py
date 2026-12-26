@@ -4,7 +4,7 @@
 
 ```bash
 $ whoami
-> hemanth — backend engineer @ KonfHub, Bangalore
+> hemanth — backend engineer @ KonfHub, Bengaluru 
 
 $ cat /etc/stack
 > python 3.14 | aws lambda | serverless framework
