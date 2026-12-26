@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=24&pause=1000&color=58A6FF&center=true&vCenter=true&width=435&lines=Hemanth-Py@github:~$+_" alt="Typing SVG" />
+  <img src="./assets/header/hemanth.svg" alt="Hemanth" width="770" />
 </p>
 
 ```bash
